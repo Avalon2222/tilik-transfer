@@ -1,5 +1,5 @@
 import { BANKS } from "./banks.ts";
-import { fromWib } from "./time.ts";
+import { fromWib, wib } from "./time.ts";
 import { emptyFields } from "./types.ts";
 import type { Fields, TransferStatus } from "./types.ts";
 import { repairReference } from "./parse.ts";
@@ -39,8 +39,13 @@ Return one JSON object with exactly these keys:
  "recipient_name": "", "recipient_account": "",   // keep masked digits like •••• 1234 as written
  "reference": "",                     // reference / transaction number exactly as printed
  "method": "", "note": "",
- "visual_flags": []                   // up to 3 short notes (max 12 words each, in LANG) about visual oddities: mismatched fonts or sizes, misaligned digits, smudged patches, inconsistent colours, cut-off text. Empty if none.
+ "visual_flags": []                   // up to 3 short notes (max 12 words each, in LANG) about visual oddities: mismatched fonts or sizes, misaligned digits, smudged patches, inconsistent colours, cut-off text. Only how the pixels look: never comment on the date, amount, names or any watermark/sample label, those are checked elsewhere. Empty if none.
 }`;
+
+function todayWib(): string {
+  const d = wib(Date.now());
+  return `${d.year}-${String(d.month + 1).padStart(2, "0")}-${String(d.day).padStart(2, "0")}`;
+}
 
 export type AiRead = { fields?: Fields; flags: string[]; isReceipt: boolean; model?: string; attempts: { model: string; result: string }[] };
 
@@ -102,7 +107,7 @@ export async function readWithModel(key: string, image: string, lang: "id" | "en
             {
               role: "user",
               content: [
-                { type: "text", text: "Read this receipt. JSON only." },
+                { type: "text", text: `Today is ${todayWib()} (WIB). Read this receipt. JSON only.` },
                 { type: "image_url", image_url: { url: image } },
               ],
             },
