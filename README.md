@@ -61,7 +61,7 @@ screenshot ──► baca isi ──────────► 11 pemeriksaan �
 ```
 
 - **Mode cepat (tanpa key)**: OCR [tesseract.js](https://github.com/naptha/tesseract.js) jalan di browser sebagai WebAssembly, ±1,6 detik per screenshot. Mesin dan data bahasa (ind + eng) disajikan dari situs ini sendiri, gambar tidak dikirim ke mana pun.
-- **Mode AI**: kalau `GROQ_API_KEY` diisi, unggahan dibaca model vision (`qwen/qwen3.8-27b`) lewat `/api/read`. Gambar tidak disimpan. Kalau model sibuk, otomatis kembali ke OCR.
+- **Mode AI**: kalau `GROQ_API_KEY` diisi, unggahan dibaca model vision (`qwen/qwen3.8-27b`) lewat `/api/read`. Gambar tidak disimpan. Kalau model sibuk, otomatis kembali ke OCR. Versi live sudah memakai mode ini.
 - Contoh bukti digambar langsung di browser (canvas) dengan jam hari ini, lalu disimpan jadi JPEG/PNG sungguhan, jadi pemeriksaan gambar berjalan pada piksel asli. Bukti "nominal diedit" dibuat seperti aslinya: diteruskan beberapa kali lewat chat, ditambal, lalu disimpan lagi.
 - Mutasi rekening adalah simulasi yang konsisten per hari. Di versi klien, mutasi ditarik dari internet banking / API bank atau layanan cek mutasi.
 
