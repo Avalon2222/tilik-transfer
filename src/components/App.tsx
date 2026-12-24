@@ -8,7 +8,7 @@ import { Alert, Arrow, Bank, Chat, Check, Clock, Cross, Fingerprint, Layers, Log
 import { Mutations } from "./Mutations";
 import { useTilik } from "./useTilik";
 
-const ADFA = "https://adfa-stones.vercel.app";
+const ADFA = "https://adfastones.com";
 
 export function App({ initialLang }: { initialLang: Lang }) {
   const [lang, setLang] = useState<Lang>(initialLang);
