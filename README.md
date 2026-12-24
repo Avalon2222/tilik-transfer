@@ -7,7 +7,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**Live demo:** https://tilik-transfer.vercel.app
+**Live demo:** https://tilik.adfastones.com
 
 ![Tilik](docs/screenshots/02_nominal_diedit.png)
 
