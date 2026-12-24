@@ -900,6 +900,11 @@ h3 {
   border-right: 1px solid var(--line);
 }
 
+/* Contoh bukti digambar di browser. Selama belum siap, tingginya sudah dipesan supaya bagian di bawahnya tidak melompat. */
+#demo:has(.scanner.empty) {
+  min-height: 2110px;
+}
+
 .scanner-in {
   position: sticky;
   top: 82px;
@@ -1852,7 +1857,12 @@ tr.fresh td {
 }
 
 .install .btn {
+  max-width: 100%;
+  height: auto;
+  min-height: 52px;
+  padding-block: 10px;
   margin-top: 26px;
+  white-space: normal;
 }
 
 .ilist {
@@ -1991,7 +2001,7 @@ tr.fresh td {
   }
 
   .install-in {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -2039,6 +2049,10 @@ tr.fresh td {
   .qitem.on {
     border-color: var(--brand);
     box-shadow: 0 0 0 3px rgba(79, 99, 255, 0.15);
+  }
+
+  #demo:has(.scanner.empty) {
+    min-height: 3265px;
   }
 
   .scanner {
