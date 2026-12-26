@@ -5,7 +5,7 @@
 [![CI](https://github.com/Avalon2222/tilik-transfer/actions/workflows/ci.yml/badge.svg)](https://github.com/Avalon2222/tilik-transfer/actions/workflows/ci.yml)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
-![License](https://img.shields.io/badge/license-MIT-green)
+![License](https://img.shields.io/badge/license-all%20rights%20reserved-green)
 
 **Live demo:** https://tilik.adfastones.com
 
@@ -97,4 +97,4 @@ Opsional: salin `.env.example` ke `.env.local` dan isi `GROQ_API_KEY` untuk mode
 
 ## Lisensi
 
-MIT. Semua bank, toko, orang, dan transaksi di demo ini fiktif. Tilik bukan produk bank dan tidak terhubung ke bank mana pun.
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE). Semua bank, toko, orang, dan transaksi di demo ini fiktif. Tilik bukan produk bank dan tidak terhubung ke bank mana pun.
